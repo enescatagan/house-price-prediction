@@ -1,12 +1,15 @@
-# house-price-prediction
-Hello 👋
+house-price-prediction
+=======================
 
----
+Project Organization
+------------
 
-### TO-DO
-
-- [ ] We have missing data in `total_bedrooms`, take care of these
-- [ ] `ocean_proximity` attribute is an **object** type, we need the prepare for model
-- [ ] `total_rooms`, `total_bedrooms`, `population`, `households`, `median_income` attributes right skewed. We need to transform these to have more symmetrical and bell-shaped distributions
-- [ ] `median_house_value` -target value- is capped out $500.000, we need to restore for ML
-- [ ] We need to scaled dataset correctly
+    ├── data
+    │   └── housing.csv             <- Data from kaggle.
+    ├── images                      <- images for visualization 
+    ├── models                      <- Trained Models
+    ├── notebooks
+    │   ├── preparation_notebooks   <- Only necessary Notebooks for model production; data preparation, pipeline creation, parameter tuning etc.
+    │   ├── testing_notebooks       <- Every notebook for quick test; dump and test notebooks
+    │   └── main.ipynb              <- Main Notebook
+    └── Readme.md                   <- Project Explanation, notes etc. 
